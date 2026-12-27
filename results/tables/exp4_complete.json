@@ -1,0 +1,819 @@
+{
+  "complete_prs": 3,
+  "excluded_rows": 4,
+  "merge_prediction": {
+    "per_cell": {
+      "complete_se_context|cot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "complete_se_context|few_shot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "complete_se_context|multi_turn": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "complete_se_context|role_based": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "complete_se_context|self_reflection": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.3333,
+        "merged": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.25,
+        "confusion": {
+          "tp": 1,
+          "fp": 1,
+          "tn": 0,
+          "fn": 1
+        }
+      },
+      "diff|cot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff|few_shot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff|role_based": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff|self_reflection": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.0,
+        "merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.0,
+        "confusion": {
+          "tp": 0,
+          "fp": 1,
+          "tn": 0,
+          "fn": 2
+        }
+      },
+      "diff_issue|cot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff_issue|few_shot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.0,
+        "merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.0,
+        "confusion": {
+          "tp": 0,
+          "fp": 1,
+          "tn": 0,
+          "fn": 2
+        }
+      },
+      "diff_issue|multi_turn": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.3333,
+        "merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "not_merged": {
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "macro_f1": 0.25,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 1,
+          "fn": 2
+        }
+      },
+      "diff_issue|role_based": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff_issue|self_reflection": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "not_merged": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667
+        },
+        "macro_f1": 0.6667,
+        "confusion": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 1,
+          "fn": 1
+        }
+      },
+      "diff_pr_description|cot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff_pr_description|few_shot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.3333,
+        "merged": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.25,
+        "confusion": {
+          "tp": 1,
+          "fp": 1,
+          "tn": 0,
+          "fn": 1
+        }
+      },
+      "diff_pr_description|multi_turn": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff_pr_description|role_based": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff_pr_description|self_reflection": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "not_merged": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667
+        },
+        "macro_f1": 0.6667,
+        "confusion": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 1,
+          "fn": 1
+        }
+      },
+      "diff_repo_context|cot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff_repo_context|few_shot": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff_repo_context|multi_turn": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.3333,
+        "merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "not_merged": {
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "macro_f1": 0.25,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 1,
+          "fn": 2
+        }
+      },
+      "diff_repo_context|role_based": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "diff_repo_context|self_reflection": {
+        "n": 3,
+        "n_merged": 2,
+        "n_not_merged": 1,
+        "accuracy": 0.3333,
+        "merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "not_merged": {
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "macro_f1": 0.25,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 1,
+          "fn": 2
+        }
+      }
+    },
+    "by_tier": {
+      "diff": {
+        "n": 12,
+        "n_merged": 8,
+        "n_not_merged": 4,
+        "accuracy": 0.5,
+        "merged": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.6667
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.3333,
+        "confusion": {
+          "tp": 6,
+          "fp": 4,
+          "tn": 0,
+          "fn": 2
+        }
+      },
+      "diff_pr_description": {
+        "n": 15,
+        "n_merged": 10,
+        "n_not_merged": 5,
+        "accuracy": 0.6,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 0.8,
+          "f1": 0.7273
+        },
+        "not_merged": {
+          "precision": 0.3333,
+          "recall": 0.2,
+          "f1": 0.25
+        },
+        "macro_f1": 0.4886,
+        "confusion": {
+          "tp": 8,
+          "fp": 4,
+          "tn": 1,
+          "fn": 2
+        }
+      },
+      "diff_repo_context": {
+        "n": 15,
+        "n_merged": 10,
+        "n_not_merged": 5,
+        "accuracy": 0.5333,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 0.6,
+          "f1": 0.6316
+        },
+        "not_merged": {
+          "precision": 0.3333,
+          "recall": 0.4,
+          "f1": 0.3636
+        },
+        "macro_f1": 0.4976,
+        "confusion": {
+          "tp": 6,
+          "fp": 3,
+          "tn": 2,
+          "fn": 4
+        }
+      },
+      "diff_issue": {
+        "n": 15,
+        "n_merged": 10,
+        "n_not_merged": 5,
+        "accuracy": 0.4667,
+        "merged": {
+          "precision": 0.625,
+          "recall": 0.5,
+          "f1": 0.5556
+        },
+        "not_merged": {
+          "precision": 0.2857,
+          "recall": 0.4,
+          "f1": 0.3333
+        },
+        "macro_f1": 0.4444,
+        "confusion": {
+          "tp": 5,
+          "fp": 3,
+          "tn": 2,
+          "fn": 5
+        }
+      },
+      "complete_se_context": {
+        "n": 15,
+        "n_merged": 10,
+        "n_not_merged": 5,
+        "accuracy": 0.6,
+        "merged": {
+          "precision": 0.6429,
+          "recall": 0.9,
+          "f1": 0.75
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.375,
+        "confusion": {
+          "tp": 9,
+          "fp": 5,
+          "tn": 0,
+          "fn": 1
+        }
+      }
+    },
+    "by_strategy": {
+      "role_based": {
+        "n": 15,
+        "n_merged": 10,
+        "n_not_merged": 5,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 10,
+          "fp": 5,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "few_shot": {
+        "n": 15,
+        "n_merged": 10,
+        "n_not_merged": 5,
+        "accuracy": 0.4667,
+        "merged": {
+          "precision": 0.5833,
+          "recall": 0.7,
+          "f1": 0.6364
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.3182,
+        "confusion": {
+          "tp": 7,
+          "fp": 5,
+          "tn": 0,
+          "fn": 3
+        }
+      },
+      "cot": {
+        "n": 15,
+        "n_merged": 10,
+        "n_not_merged": 5,
+        "accuracy": 0.6667,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "not_merged": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 10,
+          "fp": 5,
+          "tn": 0,
+          "fn": 0
+        }
+      },
+      "self_reflection": {
+        "n": 15,
+        "n_merged": 10,
+        "n_not_merged": 5,
+        "accuracy": 0.4,
+        "merged": {
+          "precision": 0.6,
+          "recall": 0.3,
+          "f1": 0.4
+        },
+        "not_merged": {
+          "precision": 0.3,
+          "recall": 0.6,
+          "f1": 0.4
+        },
+        "macro_f1": 0.4,
+        "confusion": {
+          "tp": 3,
+          "fp": 2,
+          "tn": 3,
+          "fn": 7
+        }
+      },
+      "multi_turn": {
+        "n": 12,
+        "n_merged": 8,
+        "n_not_merged": 4,
+        "accuracy": 0.5,
+        "merged": {
+          "precision": 0.6667,
+          "recall": 0.5,
+          "f1": 0.5714
+        },
+        "not_merged": {
+          "precision": 0.3333,
+          "recall": 0.5,
+          "f1": 0.4
+        },
+        "macro_f1": 0.4857,
+        "confusion": {
+          "tp": 4,
+          "fp": 2,
+          "tn": 2,
+          "fn": 4
+        }
+      }
+    },
+    "pooled_over_all_cells": {
+      "n": 72,
+      "n_merged": 48,
+      "n_not_merged": 24,
+      "accuracy": 0.5417,
+      "merged": {
+        "precision": 0.6415,
+        "recall": 0.7083,
+        "f1": 0.6733
+      },
+      "not_merged": {
+        "precision": 0.2632,
+        "recall": 0.2083,
+        "f1": 0.2326
+      },
+      "macro_f1": 0.4529,
+      "confusion": {
+        "tp": 34,
+        "fp": 19,
+        "tn": 5,
+        "fn": 14
+      }
+    },
+    "abstentions": 0,
+    "note": "by_tier/by_strategy pool the SAME few PRs across the other axis, so their rows are not independent; they answer 'does this axis shift predictions on the same PRs', which is the paired signal this experiment is after. per_cell n is tiny (see caveats)."
+  }
+}

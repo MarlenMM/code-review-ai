@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or its dataset, please cite it as below."
+title: "Code Review AI: merge prediction and assisted review in VS Code"
+type: software
+authors:
+  - family-names: Melis
+    given-names: Marlen
+    affiliation: KAIST
+version: 1.2.0
+license: MIT
+repository-code: "https://github.com/MarlenMM/code-review-ai"
+keywords:
+  - code review
+  - mining software repositories
+  - pull requests
+  - merge prediction
+  - large language models
+  - prompt engineering
+  - AI-generated code
+  - VS Code extension
+abstract: >-
+  A VS Code extension and FastAPI service for reviewing unstaged Git changes.
+  The study uses 1,494 closed pull requests from five open-source projects.
+  It compares SVM and Random Forest merge predictions, explores prompts on
+  small subsets and reports a follow-up evaluation with time-ordered
+  validation. Merge outcomes and review comment quality are distinct tasks.

@@ -1,0 +1,93 @@
+{
+  "name": "code-review-ai",
+  "displayName": "Code Review AI",
+  "description": "Review unstaged Git changes with a Random Forest merge score and optional AI comments from a FastAPI backend.",
+  "version": "1.2.0",
+  "publisher": "MarlenMM",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarlenMM/code-review-ai"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeReviewAi.reviewCurrentChanges",
+        "title": "Review Current Changes",
+        "category": "Code Review AI"
+      },
+      {
+        "command": "codeReviewAi.clearHighlights",
+        "title": "Clear Review Highlights",
+        "category": "Code Review AI"
+      },
+      {
+        "command": "codeReviewAi.jumpToComment",
+        "title": "Jump To Review Comment",
+        "category": "Code Review AI"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "codeReviewAi.jumpToComment",
+          "when": "false"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Code Review AI",
+      "properties": {
+        "codeReviewAi.backendUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:8000",
+          "description": "Receives the full unstaged Git diff from the first workspace folder. Only use a trusted backend."
+        },
+        "codeReviewAi.mode": {
+          "type": "string",
+          "enum": [
+            "fast",
+            "deep"
+          ],
+          "enumDescriptions": [
+            "Send the diff to the configured backend for an ML score. No LLM provider is used.",
+            "Also send code excerpts to a provider (default Qwen) for two turns. Quota may apply. The backend can opt into disk caching."
+          ],
+          "default": "fast",
+          "description": "Which backend mode to request."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -w -p ./",
+    "pretest": "npm run compile",
+    "test": "node --test out/test/*.test.js",
+    "test:integration": "npm run compile && node ./out/test/runTest.js",
+    "package": "vsce package --no-dependencies",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.20.8",
+    "@types/vscode": "^1.85.0",
+    "@vscode/test-electron": "^3.1.0",
+    "@vscode/vsce": "^4.1.1",
+    "mocha": "^12.0.3",
+    "typescript": "^5.4.0"
+  },
+  "overrides": {
+    "glob": "15.0.10",
+    "minimatch": "11.0.22"
+  }
+}

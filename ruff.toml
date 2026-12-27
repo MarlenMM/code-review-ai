@@ -1,0 +1,3 @@
+# Check Python name resolution and syntax across the research and API code.
+[lint]
+select = ["F", "E9"]

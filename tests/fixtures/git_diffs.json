@@ -1,0 +1,78 @@
+[
+  {
+    "path": "inc.cpp",
+    "diff": "diff --git a/inc.cpp b/inc.cpp\n--- a/inc.cpp\n+++ b/inc.cpp\n@@ -7 +7 @@\n---counter;\n+++counter;\n",
+    "deletions": 1,
+    "first": 7,
+    "lines": [
+      [
+        7,
+        "++counter;"
+      ]
+    ],
+    "status": "modified"
+  },
+  {
+    "path": "a b.md",
+    "diff": "--- a/a b.md\tdate\n+++ b/a b.md\tdate\n@@ -3,2 +3,2 @@\n example\n--- old\n+++ example\n",
+    "deletions": 1,
+    "first": 4,
+    "lines": [
+      [
+        4,
+        "++ example"
+      ]
+    ],
+    "status": "modified"
+  },
+  {
+    "path": "리뷰.py",
+    "diff": "diff --git \"a/\\353\\246\\254\\353\\267\\260.py\" \"b/\\353\\246\\254\\353\\267\\260.py\"\n--- \"a/\\353\\246\\254\\353\\267\\260.py\"\n+++ \"b/\\353\\246\\254\\353\\267\\260.py\"\n@@ -1 +1 @@\n-a\n+b\n",
+    "deletions": 1,
+    "first": 1,
+    "lines": [
+      [
+        1,
+        "b"
+      ]
+    ],
+    "status": "modified"
+  },
+  {
+    "path": "리뷰.py",
+    "diff": "diff --git a/x \"b/\\353\\246\\254\\353\\267\\260.py\"\nrename from x\nrename to \"\\353\\246\\254\\353\\267\\260.py\"\n",
+    "deletions": 0,
+    "first": 1,
+    "lines": [],
+    "status": "renamed"
+  },
+  {
+    "path": "리뷰.py",
+    "diff": "diff --git \"a/\\353\\246\\254\\353\\267\\260.py\" \"b/\\353\\246\\254\\353\\267\\260.py\"\nBinary files differ\n",
+    "deletions": 0,
+    "first": 1,
+    "lines": [],
+    "status": "modified"
+  },
+  {
+    "path": "tab\t\"quote\".txt",
+    "diff": "--- /dev/null\n+++ \"b/tab\\t\\\"quote\\\".txt\"\n@@ -0,0 +1 @@\n+text\n",
+    "deletions": 0,
+    "first": 1,
+    "lines": [
+      [
+        1,
+        "text"
+      ]
+    ],
+    "status": "added"
+  },
+  {
+    "path": "old name.py",
+    "diff": "--- a/old name.py\t\n+++ /dev/null\n@@ -1 +0,0 @@\n-removed\n",
+    "deletions": 1,
+    "first": 1,
+    "lines": [],
+    "status": "removed"
+  }
+]

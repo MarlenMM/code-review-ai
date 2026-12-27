@@ -1,0 +1,385 @@
+{
+  "baseline": {
+    "always_merge": {
+      "n": 224,
+      "correct": 184,
+      "accuracy": 0.8214,
+      "not_merged_detected": 0,
+      "not_merged": 40,
+      "macro_f1": 0.451,
+      "confusion_matrix_close_merge": [
+        [
+          0,
+          40
+        ],
+        [
+          0,
+          184
+        ]
+      ]
+    },
+    "plain": {
+      "n": 224,
+      "correct": 184,
+      "accuracy": 0.8214,
+      "not_merged_detected": 10,
+      "not_merged": 40,
+      "macro_f1": 0.6151,
+      "confusion_matrix_close_merge": [
+        [
+          10,
+          30
+        ],
+        [
+          10,
+          174
+        ]
+      ]
+    },
+    "plain_exp3_subset": {
+      "n": 16,
+      "correct": 15,
+      "accuracy": 0.9375,
+      "not_merged_detected": 1,
+      "not_merged": 2,
+      "macro_f1": 0.8161,
+      "confusion_matrix_close_merge": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          14
+        ]
+      ]
+    },
+    "balanced": {
+      "n": 224,
+      "correct": 172,
+      "accuracy": 0.7679,
+      "not_merged_detected": 17,
+      "not_merged": 40,
+      "macro_f1": 0.6259,
+      "confusion_matrix_close_merge": [
+        [
+          17,
+          23
+        ],
+        [
+          29,
+          155
+        ]
+      ]
+    },
+    "balanced_exp3_subset": {
+      "n": 16,
+      "correct": 12,
+      "accuracy": 0.75,
+      "not_merged_detected": 1,
+      "not_merged": 2,
+      "macro_f1": 0.5897,
+      "confusion_matrix_close_merge": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          11
+        ]
+      ]
+    },
+    "balanced_default_metadata": {
+      "n": 224,
+      "correct": 159,
+      "accuracy": 0.7098,
+      "not_merged_detected": 15,
+      "not_merged": 40,
+      "macro_f1": 0.5658,
+      "confusion_matrix_close_merge": [
+        [
+          15,
+          25
+        ],
+        [
+          40,
+          144
+        ]
+      ],
+      "decisions_changed": 67
+    }
+  },
+  "timing": {
+    "train_unresolved_at_own_repo_cutoff": 192,
+    "history_counts_changed": 523,
+    "test_history_counts_changed": 111,
+    "history_rates_changed_including_missing": 351
+  },
+  "projects": {
+    "dotnet/aspnetcore": {
+      "cutoff": "2026-07-16T08:43:46+00:00",
+      "train": 464,
+      "test": 38,
+      "latest_training_close": "2026-07-15T22:35:22+00:00",
+      "fold_sizes_train_validation": [
+        [
+          55,
+          115
+        ],
+        [
+          193,
+          115
+        ],
+        [
+          293,
+          116
+        ]
+      ],
+      "selected": {
+        "rf_v1_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 100
+        },
+        "rf_v1_balanced": {
+          "randomforestclassifier__max_depth": null,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v2_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v2_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 100
+        }
+      }
+    },
+    "dotnet/runtime": {
+      "cutoff": "2026-07-20T15:09:35+00:00",
+      "train": 686,
+      "test": 38,
+      "latest_training_close": "2026-07-20T15:02:20+00:00",
+      "fold_sizes_train_validation": [
+        [
+          105,
+          171
+        ],
+        [
+          247,
+          172
+        ],
+        [
+          428,
+          171
+        ]
+      ],
+      "selected": {
+        "rf_v1_plain": {
+          "randomforestclassifier__max_depth": null,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v1_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 100
+        },
+        "rf_v2_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 100
+        },
+        "rf_v2_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        }
+      }
+    },
+    "home-assistant/core": {
+      "cutoff": "2026-07-20T18:41:29+00:00",
+      "train": 705,
+      "test": 54,
+      "latest_training_close": "2026-07-20T18:41:09+00:00",
+      "fold_sizes_train_validation": [
+        [
+          108,
+          175
+        ],
+        [
+          255,
+          176
+        ],
+        [
+          440,
+          175
+        ]
+      ],
+      "selected": {
+        "rf_v1_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v1_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v2_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v2_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 100
+        }
+      }
+    },
+    "microsoft/semantic-kernel": {
+      "cutoff": "2026-05-14T01:04:29+00:00",
+      "train": 209,
+      "test": 55,
+      "latest_training_close": "2026-05-14T00:53:08+00:00",
+      "fold_sizes_train_validation": [
+        [
+          42,
+          52
+        ],
+        [
+          55,
+          52
+        ],
+        [
+          131,
+          52
+        ]
+      ],
+      "selected": {
+        "rf_v1_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v1_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 100
+        },
+        "rf_v2_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v2_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 100
+        }
+      }
+    },
+    "microsoft/vscode": {
+      "cutoff": "2026-07-21T19:15:30+00:00",
+      "train": 821,
+      "test": 39,
+      "latest_training_close": "2026-07-21T18:59:47+00:00",
+      "fold_sizes_train_validation": [
+        [
+          133,
+          204
+        ],
+        [
+          313,
+          205
+        ],
+        [
+          470,
+          204
+        ]
+      ],
+      "selected": {
+        "rf_v1_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v1_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v2_plain": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        },
+        "rf_v2_balanced": {
+          "randomforestclassifier__max_depth": 5,
+          "randomforestclassifier__n_estimators": 300
+        }
+      }
+    }
+  },
+  "temporal": {
+    "rf_v1_plain": {
+      "n": 224,
+      "correct": 184,
+      "accuracy": 0.8214,
+      "not_merged_detected": 12,
+      "not_merged": 40,
+      "macro_f1": 0.6354,
+      "confusion_matrix_close_merge": [
+        [
+          12,
+          28
+        ],
+        [
+          12,
+          172
+        ]
+      ]
+    },
+    "rf_v1_balanced": {
+      "n": 224,
+      "correct": 162,
+      "accuracy": 0.7232,
+      "not_merged_detected": 23,
+      "not_merged": 40,
+      "macro_f1": 0.6218,
+      "confusion_matrix_close_merge": [
+        [
+          23,
+          17
+        ],
+        [
+          45,
+          139
+        ]
+      ]
+    },
+    "rf_v2_plain": {
+      "n": 224,
+      "correct": 191,
+      "accuracy": 0.8527,
+      "not_merged_detected": 11,
+      "not_merged": 40,
+      "macro_f1": 0.658,
+      "confusion_matrix_close_merge": [
+        [
+          11,
+          29
+        ],
+        [
+          4,
+          180
+        ]
+      ]
+    },
+    "rf_v2_balanced": {
+      "n": 224,
+      "correct": 189,
+      "accuracy": 0.8438,
+      "not_merged_detected": 17,
+      "not_merged": 40,
+      "macro_f1": 0.7002,
+      "confusion_matrix_close_merge": [
+        [
+          17,
+          23
+        ],
+        [
+          12,
+          172
+        ]
+      ]
+    }
+  }
+}
